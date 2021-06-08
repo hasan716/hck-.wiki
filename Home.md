@@ -1,0 +1,1 @@
+Hck projeye hoşgeldiniz burda paralarla yeni teknolojik aletler geliştirin yuruyemeyenlere yardım edecek yadanyurume alati olsa bile onlara daha iyisini yapıp taktir edicez benide şirkete alırsanız bunları üstünde calisicam
